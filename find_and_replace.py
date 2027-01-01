@@ -4,18 +4,23 @@ import os
 
 
 find = """
-<p>Copyright &copy; 2023 - 2026 by Benjamin Chase</p>
-            <p>The code for this website, excluding dependencies, is licensed under the GNU GPLv3 license.</p>
-            <p>Code and license are available at: <a href="https://github.com/perspector/perspector.github.io">GitHub</a></p>
-            <p><a href="https://github.com/perspector/perspector.github.io/actions/workflows/pages/pages-build-deployment"><img src="https://github.com/perspector/perspector.github.io/actions/workflows/pages/pages-build-deployment/badge.svg"></a><p>
-"""
-
-replace = """
-<p>Copyright &copy; 2023 - 2026 by Benjamin Chase</p>
+<div class="footer-text">
+            <p>Copyright &copy; 2023 - 2026 by Benjamin Chase</p>
             <p>The code for this website, excluding dependencies, is licensed under the GNU GPLv3 license.</p>
             <p>Code and license are available at: <a href="https://github.com/perspector/perspector.github.io">GitHub</a></p>
             <p><a href="https://github.com/perspector/perspector.github.io/actions/workflows/pages/pages-build-deployment"><img src="https://github.com/perspector/perspector.github.io/actions/workflows/pages/pages-build-deployment/badge.svg"></a></p>
             <p><a href="https://perspector.github.io/impressum.html">Impressum</a></p>
+        </div>
+"""
+
+replace = """
+<div class="footer-text">
+            <p>Copyright &copy; 2023 - 2027 by Benjamin Chase</p>
+            <p>The code for this website, excluding dependencies, is licensed under the GNU GPLv3 license.</p>
+            <p>Code and license are available at: <a href="https://github.com/perspector/perspector.github.io">GitHub</a></p>
+            <p><a href="https://github.com/perspector/perspector.github.io/actions/workflows/pages/pages-build-deployment"><img src="https://github.com/perspector/perspector.github.io/actions/workflows/pages/pages-build-deployment/badge.svg"></a></p>
+            <p><a href="https://perspector.github.io/impressum.html">Impressum</a></p>
+        </div>
 """
 # remove leading and trailing newline
 find = find[1:-1]
